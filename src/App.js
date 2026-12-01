@@ -51,6 +51,9 @@ import WebsiteContentStrategyBeforeDesign from "./pages/Blogs/website-content-st
 import WebsiteDesignedForGoogleNotHumans from "./pages/Blogs/website-designed-for-google-not-humans";
 import BestWebsiteAndWebDevelopmentCompanyNashik from "./pages/Blogs/best-website-and-web-development-company-in-nashik";
 import BestBrandingAgencyAndMarketingCompanyNashik from "./pages/Blogs/best-branding-agency-and-marketing-company-in-nashik";
+import HowToGetMyBusinessOnFirstPageOfGoogleInNashik from "./pages/Blogs/how-to-get-my-business-on-first-page-of-google-in-nashik";
+import WhichCompanyProvidesCompleteDigitalMarketingServicesForBusinesses from "./pages/Blogs/which-company-provides-complete-digital-marketing-services-for-businesses";
+import HowCanIGetMoreEnquiriesThroughMyBusinessWebsite from "./pages/Blogs/how-can-i-get-more-enquiries-through-my-business-website";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -137,6 +140,9 @@ const App = () => {
               <Route path="/blogs" element={<Blogs />} />
               <Route path="/best-website-and-web-development-company-in-nashik" element={<BestWebsiteAndWebDevelopmentCompanyNashik />} />
               <Route path="/best-branding-agency-and-marketing-company-in-nashik" element={<BestBrandingAgencyAndMarketingCompanyNashik />} />
+              <Route path="/how-to-get-my-business-on-first-page-of-google-in-nashik" element={<HowToGetMyBusinessOnFirstPageOfGoogleInNashik />} />
+              <Route path="/which-company-provides-complete-digital-marketing-services-for-businesses" element={<WhichCompanyProvidesCompleteDigitalMarketingServicesForBusinesses />} />
+              <Route path="/how-can-i-get-more-enquiries-through-my-business-website" element={<HowCanIGetMoreEnquiriesThroughMyBusinessWebsite />} />
               <Route
                 path="/best-website-design-company-in-nashik"
                 element={<BestWebsiteDesignCompanyInNashik />}

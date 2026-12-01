@@ -5,6 +5,30 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 
 const Blogs = () => {
   const blogs = [
+      {
+    name: "How to Get My Business on the First Page of Google in Nashik? A Practical Local SEO Guide",
+    thumbnail: "/images/blogs/first-page-google-nashik-hero.svg",
+    slug: "how-to-get-my-business-on-first-page-of-google-in-nashik",
+    blogpara:
+      "Want to rank on the first page of Google in Nashik? Learn local SEO, Google Business Profile and website steps that bring customers to your business.",
+    altseo: "seo company in nashik",
+  },
+  {
+    name: "Which Company Provides Complete Digital Marketing Services for Businesses? A Guide to Choosing the Right Partner",
+    thumbnail: "/images/blogs/complete-digital-marketing-services-hero.svg",
+    slug: "which-company-provides-complete-digital-marketing-services-for-businesses",
+    blogpara:
+      "Wondering which company offers complete digital marketing services? See what full-service marketing includes and how to pick the right agency in Nashik.",
+    altseo: "digital marketing agency in nashik",
+  },
+  {
+    name: "How Can I Get More Enquiries Through My Business Website? 9 Proven Ways to Turn Visitors into Leads",
+    thumbnail: "/images/blogs/more-enquiries-website-hero.svg",
+    slug: "how-can-i-get-more-enquiries-through-my-business-website",
+    blogpara:
+      "Getting traffic but few enquiries? Discover design, CTA, speed, SEO and form tips that turn your business website into a steady lead generator.",
+    altseo: "website design and development company in nashik",
+  },
         {
       name: "Best Website & Web Development Company in Nashik: How to Choose the Right Partner in 2026",
       thumbnail: "/images/blogs/nashik-web-development-hero.svg",
