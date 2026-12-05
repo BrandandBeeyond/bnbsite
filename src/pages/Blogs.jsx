@@ -5,6 +5,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 
 const Blogs = () => {
   const blogs = [
+    {
+  name: "How Hotels and Resorts Can Get More Direct Bookings Without Depending Only on Travel Platforms",
+  thumbnail: "/blog-thumbs/direct-bookings.svg",
+  slug: "how-hotels-and-resorts-can-get-more-direct-bookings",
+  blogpara:
+    "Travel platforms bring visibility, but they also take commission and the guest relationship. Learn how hotels and resorts can grow direct bookings through SEO, website optimization, Google Ads, social media and WhatsApp.",
+  altseo: "Hotel and resort direct booking strategies by Brand and Beeyond digital marketing agency",
+},
       {
     name: "How to Get My Business on the First Page of Google in Nashik? A Practical Local SEO Guide",
     thumbnail: "/images/blogs/first-page-google-nashik-hero.svg",

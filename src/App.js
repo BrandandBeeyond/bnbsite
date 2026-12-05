@@ -54,6 +54,7 @@ import BestBrandingAgencyAndMarketingCompanyNashik from "./pages/Blogs/best-bran
 import HowToGetMyBusinessOnFirstPageOfGoogleInNashik from "./pages/Blogs/how-to-get-my-business-on-first-page-of-google-in-nashik";
 import WhichCompanyProvidesCompleteDigitalMarketingServicesForBusinesses from "./pages/Blogs/which-company-provides-complete-digital-marketing-services-for-businesses";
 import HowCanIGetMoreEnquiriesThroughMyBusinessWebsite from "./pages/Blogs/how-can-i-get-more-enquiries-through-my-business-website";
+import HowHotelsAndResortsCanGetMoreDirectBookings from "./pages/Blogs/how-hotels-and-resorts-can-get-more-direct-bookings";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -143,6 +144,8 @@ const App = () => {
               <Route path="/how-to-get-my-business-on-first-page-of-google-in-nashik" element={<HowToGetMyBusinessOnFirstPageOfGoogleInNashik />} />
               <Route path="/which-company-provides-complete-digital-marketing-services-for-businesses" element={<WhichCompanyProvidesCompleteDigitalMarketingServicesForBusinesses />} />
               <Route path="/how-can-i-get-more-enquiries-through-my-business-website" element={<HowCanIGetMoreEnquiriesThroughMyBusinessWebsite />} />
+              <Route path="/how-hotels-and-resorts-can-get-more-direct-bookings" element={<HowHotelsAndResortsCanGetMoreDirectBookings />}
+/>
               <Route
                 path="/best-website-design-company-in-nashik"
                 element={<BestWebsiteDesignCompanyInNashik />}
