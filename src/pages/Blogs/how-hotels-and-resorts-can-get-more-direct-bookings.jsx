@@ -17,14 +17,62 @@ const meta = {
     "hotel digital marketing agency, resort digital marketing services, hotel marketing agency in India, direct hotel bookings, hotel online booking strategies, digital marketing for hotels and resorts, how to increase hotel bookings, how to get direct bookings for hotels, resort marketing strategies, hotel website development, hotel SEO services, hotel social media marketing, hotel lead generation strategies, hotel Google Ads management, online marketing for resorts, hotel website optimization, increase resort bookings online, hospitality digital marketing agency, hotel branding and promotion, digital marketing agency for resorts, direct booking strategies for resorts, digital marketing agency in Nashik, Brand and Beeyond",
 };
 
-const C = {
-  bg: "#141414",
-  card: "#1f1f1f",
-  line: "#333333",
-  head: "#ffffff",
-  body: "#d4d4d8",
-  accent: "#f5a623",
-};
+const css = `
+.hb{background:#141414;color:#d4d4d8;padding:28px 16px 64px;overflow-x:hidden}
+.hb *{box-sizing:border-box}
+.hb-wrap{max-width:820px;margin:0 auto}
+.hb-meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:#a1a1aa;margin-bottom:20px}
+.hb-meta a{color:#f5a623;text-decoration:underline}
+.hb-lead p{font-size:17px;line-height:1.75;margin:0 0 16px;color:#d4d4d8;overflow-wrap:anywhere}
+.hb-lead p:first-child{font-size:19px;color:#fff;font-weight:500}
+.hb-toc{background:#1c1c1c;border:1px solid #333;border-radius:16px;padding:18px;margin:28px 0 0}
+.hb-toc h2{font-size:18px;color:#fff;margin:0 0 12px;font-weight:700}
+.hb-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:8px}
+.hb-toc a{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;background:#252525;color:#e4e4e7;text-decoration:none;font-size:15px;line-height:1.35}
+.hb-toc a span{flex:none;width:28px;height:28px;border-radius:8px;background:#f5a623;color:#111;font-weight:800;display:grid;place-items:center;font-size:13px}
+.hb-sec{margin-top:48px;scroll-margin-top:100px}
+.hb-img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;border:1px solid #333;display:block}
+.hb-h{display:flex;gap:12px;align-items:flex-start;margin:20px 0 14px}
+.hb-num{flex:none;width:40px;height:40px;border-radius:12px;background:#f5a623;color:#111;font-weight:800;display:grid;place-items:center;font-size:16px}
+.hb-h h2{margin:0;color:#fff;font-size:22px;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.hb-p{font-size:16px;line-height:1.8;margin:0 0 14px;color:#d4d4d8;overflow-wrap:anywhere}
+.hb-list{list-style:none;margin:16px 0;padding:0;display:grid;gap:10px}
+.hb-list li{position:relative;background:#1c1c1c;border:1px solid #2e2e2e;border-radius:12px;padding:12px 14px 12px 46px;font-size:15.5px;line-height:1.6;color:#e4e4e7;overflow-wrap:anywhere}
+.hb-list li::before{content:"\\2713";position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:50%;background:rgba(245,166,35,.18);color:#f5a623;font-size:13px;font-weight:800;display:grid;place-items:center}
+.hb-callout{border-left:4px solid #f5a623;background:#1c1c1c;border-radius:0 12px 12px 0;padding:14px 16px;margin:16px 0 0;font-size:16px;line-height:1.75;color:#f4f4f5;overflow-wrap:anywhere}
+.hb-faq{margin-top:56px;scroll-margin-top:100px}
+.hb-faq h2{color:#fff;font-size:24px;margin:0 0 16px;font-weight:700}
+.hb-faq details{background:#1c1c1c;border:1px solid #333;border-radius:12px;margin-bottom:10px;overflow:hidden}
+.hb-faq summary{cursor:pointer;padding:16px 18px;color:#fff;font-weight:600;font-size:16px;line-height:1.4;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.hb-faq summary::-webkit-details-marker{display:none}
+.hb-faq summary::after{content:"+";color:#f5a623;font-size:24px;line-height:1;flex:none}
+.hb-faq details[open] summary::after{content:"\\2212"}
+.hb-faq details p{margin:0;padding:0 18px 18px;font-size:15.5px;line-height:1.75;color:#d4d4d8}
+.hb-cta{margin-top:56px;text-align:center;padding:28px 20px;border-radius:18px;background:linear-gradient(135deg,#1f1f1f,#2b2210);border:1px solid #f5a623}
+.hb-cta h2{color:#fff;font-size:22px;line-height:1.3;margin:0;font-weight:700}
+.hb-cta p{max-width:520px;margin:12px auto 0;line-height:1.7;font-size:15.5px;color:#d4d4d8}
+.hb-btn{display:block;width:100%;max-width:320px;margin:22px auto 0;padding:14px 24px;border-radius:999px;background:#f5a623;color:#111;font-weight:700;font-size:15px;text-decoration:none;text-align:center}
+@media(min-width:640px){
+  .hb-toc ol{grid-template-columns:1fr 1fr}
+  .hb-cta{padding:40px 32px}
+}
+@media(min-width:768px){
+  .hb{padding:56px 24px 96px}
+  .hb-lead p{font-size:18px}
+  .hb-lead p:first-child{font-size:21px}
+  .hb-toc{padding:24px}
+  .hb-sec{margin-top:64px}
+  .hb-h{gap:16px;margin:26px 0 16px}
+  .hb-num{width:48px;height:48px;font-size:18px}
+  .hb-h h2{font-size:30px}
+  .hb-p{font-size:17px}
+  .hb-list li{font-size:16.5px;padding:14px 16px 14px 52px}
+  .hb-list li::before{left:16px;top:14px}
+  .hb-callout{font-size:17px;padding:18px 22px}
+  .hb-faq h2,.hb-cta h2{font-size:30px}
+  .hb-btn{width:auto;display:inline-block;max-width:none}
+}
+`;
 
 const intro = [
   "Travel platforms are useful. They bring visibility, and for a new property they can fill rooms quickly. The problem starts when they become the only way guests find you.",
@@ -35,6 +83,7 @@ const intro = [
 const sections = [
   {
     n: "1",
+    short: "Over-dependence on booking platforms",
     heading: "Why Hotels and Resorts Depend Too Much on Third-Party Booking Platforms",
     image: "01-dependence-on-ota.jpg",
     alt: "Hotel owner reviewing booking commissions from travel platforms",
@@ -53,6 +102,7 @@ const sections = [
   },
   {
     n: "2",
+    short: "A website that converts",
     heading: "Build a Website That Converts Visitors into Guests",
     image: "02-hotel-website.jpg",
     alt: "Mobile-friendly hotel website with booking enquiry button",
@@ -73,6 +123,7 @@ const sections = [
   },
   {
     n: "3",
+    short: "Hotel SEO on Google",
     heading: "Improve Google Search Visibility Through Hotel SEO",
     image: "03-hotel-seo.jpg",
     alt: "Hotel SEO search results showing a resort ranking on Google",
@@ -92,6 +143,7 @@ const sections = [
   },
   {
     n: "4",
+    short: "Google Business Profile",
     heading: "Use Google Business Profile to Attract Nearby Travellers",
     image: "04-google-business-profile.jpg",
     alt: "Google Business Profile of a resort with photos, reviews and call button",
@@ -110,6 +162,7 @@ const sections = [
   },
   {
     n: "5",
+    short: "Social media to bookings",
     heading: "Turn Social Media Engagement into Room Bookings",
     image: "05-hotel-social-media.jpg",
     alt: "Resort Instagram reels and posts driving direct bookings",
@@ -128,6 +181,7 @@ const sections = [
   },
   {
     n: "6",
+    short: "Google and Meta Ads",
     heading: "Run Targeted Google and Meta Ads",
     image: "06-hotel-ads.jpg",
     alt: "Google Ads and Meta Ads campaign dashboard for a resort",
@@ -146,6 +200,7 @@ const sections = [
   },
   {
     n: "7",
+    short: "Offers for direct bookings",
     heading: "Use Attractive Offers to Encourage Direct Bookings",
     image: "07-direct-booking-offers.jpg",
     alt: "Direct booking offer banner for a resort website",
@@ -163,6 +218,7 @@ const sections = [
   },
   {
     n: "8",
+    short: "Reviews and testimonials",
     heading: "Build Trust Through Guest Reviews and Testimonials",
     image: "08-guest-reviews.jpg",
     alt: "Guest reviews and testimonials displayed on a hotel website",
@@ -180,6 +236,7 @@ const sections = [
   },
   {
     n: "9",
+    short: "WhatsApp enquiries",
     heading: "Make WhatsApp Enquiries Easier for Potential Guests",
     image: "09-whatsapp-enquiry.jpg",
     alt: "WhatsApp enquiry button on a hotel website",
@@ -197,6 +254,7 @@ const sections = [
   },
   {
     n: "10",
+    short: "A complete marketing strategy",
     heading: "Why a Complete Digital Marketing Strategy Matters",
     image: "10-complete-strategy.jpg",
     alt: "Digital marketing strategy for hotels combining SEO, ads and social media",
@@ -275,101 +333,76 @@ export default function HowHotelsAndResortsCanGetMoreDirectBookings() {
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
 
+      <style>{css}</style>
+
       <HexCanvas title={TITLE} />
 
-      <main style={{ background: C.bg, color: C.body }} className="px-4 py-12 md:py-16">
-        <article className="mx-auto max-w-4xl">
-          <div className="mb-8 flex flex-wrap items-center gap-4 text-sm">
-            <Link to="/blogs" style={{ color: C.accent }} className="underline">
-              Back to Blogs
-            </Link>
-            <span style={{ color: "#a1a1aa" }}>5 December 2026 · By Brand and Beeyond</span>
+      <main className="hb">
+        <article className="hb-wrap">
+          <div className="hb-meta">
+            <Link to="/blogs">Back to Blogs</Link>
+            <span>5 December 2026</span>
+            <span>By Brand and Beeyond</span>
           </div>
 
-          <div className="space-y-4">
+          <div className="hb-lead">
             {intro.map((p) => (
-              <p key={p} style={{ color: C.body }} className="text-base leading-8 md:text-lg">
-                {p}
-              </p>
+              <p key={p}>{p}</p>
             ))}
           </div>
 
-          <div className="mt-12 space-y-14">
-            {sections.map((s) => (
-              <section key={s.n} className="space-y-5">
-                <img
-                  src={`${IMG}/${s.image}`}
-                  alt={s.alt}
-                  loading="lazy"
-                  className="w-full rounded-xl object-cover"
-                  style={{ border: `1px solid ${C.line}` }}
-                />
-                <h2 style={{ color: C.head }} className="text-2xl font-bold leading-snug md:text-3xl">
-                  <span style={{ color: C.accent }}>{s.n}.</span> {s.heading}
-                </h2>
-                {s.paragraphs.map((p) => (
-                  <p key={p} style={{ color: C.body }} className="text-base leading-8">
-                    {p}
-                  </p>
-                ))}
-                {s.bullets && (
-                  <ul className="space-y-2 pl-5" style={{ listStyle: "disc", color: C.accent }}>
-                    {s.bullets.map((b) => (
-                      <li key={b} style={{ color: C.body }} className="text-base leading-7">
-                        {b}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {s.closing && (
-                  <p style={{ color: C.body }} className="text-base leading-8">
-                    {s.closing}
-                  </p>
-                )}
-              </section>
-            ))}
-          </div>
-
-          <section className="mt-16">
-            <h2 style={{ color: C.head }} className="text-2xl font-bold md:text-3xl">
-              Frequently Asked Questions
-            </h2>
-            <div className="mt-6 space-y-4">
-              {faqs.map((f) => (
-                <div
-                  key={f.q}
-                  className="rounded-xl p-5"
-                  style={{ background: C.card, border: `1px solid ${C.line}` }}
-                >
-                  <h3 style={{ color: C.head }} className="text-lg font-semibold">
-                    {f.q}
-                  </h3>
-                  <p style={{ color: C.body }} className="mt-2 leading-7">
-                    {f.a}
-                  </p>
-                </div>
+          <nav className="hb-toc" aria-label="In this guide">
+            <h2>In this guide</h2>
+            <ol>
+              {sections.map((s) => (
+                <li key={s.n}>
+                  <a href={`#s${s.n}`}>
+                    <span>{s.n}</span>
+                    {s.short}
+                  </a>
+                </li>
               ))}
-            </div>
+            </ol>
+          </nav>
+
+          {sections.map((s) => (
+            <section key={s.n} id={`s${s.n}`} className="hb-sec">
+              <img className="hb-img" src={`${IMG}/${s.image}`} alt={s.alt} loading="lazy" />
+              <div className="hb-h">
+                <div className="hb-num">{s.n}</div>
+                <h2>{s.heading}</h2>
+              </div>
+              {s.paragraphs.map((p) => (
+                <p key={p} className="hb-p">{p}</p>
+              ))}
+              {s.bullets && (
+                <ul className="hb-list">
+                  {s.bullets.map((b) => (
+                    <li key={b}>{b}</li>
+                  ))}
+                </ul>
+              )}
+              {s.closing && <div className="hb-callout">{s.closing}</div>}
+            </section>
+          ))}
+
+          <section className="hb-faq" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            {faqs.map((f) => (
+              <details key={f.q}>
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
           </section>
 
-          <div
-            className="mt-14 rounded-2xl p-8 text-center"
-            style={{ background: C.card, border: `1px solid ${C.accent}` }}
-          >
-            <h2 style={{ color: C.head }} className="text-2xl font-bold">
-              Want More Direct Bookings for Your Hotel or Resort?
-            </h2>
-            <p style={{ color: C.body }} className="mx-auto mt-3 max-w-xl leading-7">
+          <div className="hb-cta">
+            <h2>Want More Direct Bookings for Your Hotel or Resort?</h2>
+            <p>
               Brand and Beeyond helps hotels and resorts grow with websites, SEO, social media, Google and Meta Ads
               and branding. Let's build a plan to bring more guests straight to you.
             </p>
-            <Link
-              to="/contact"
-              className="mt-5 inline-block rounded-full px-7 py-3 text-sm font-semibold"
-              style={{ background: C.accent, color: "#111111" }}
-            >
-              Talk to Our Team
-            </Link>
+            <Link to="/contact" className="hb-btn">Talk to Our Team</Link>
           </div>
         </article>
       </main>
