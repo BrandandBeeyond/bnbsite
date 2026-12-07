@@ -55,6 +55,10 @@ import HowToGetMyBusinessOnFirstPageOfGoogleInNashik from "./pages/Blogs/how-to-
 import WhichCompanyProvidesCompleteDigitalMarketingServicesForBusinesses from "./pages/Blogs/which-company-provides-complete-digital-marketing-services-for-businesses";
 import HowCanIGetMoreEnquiriesThroughMyBusinessWebsite from "./pages/Blogs/how-can-i-get-more-enquiries-through-my-business-website";
 import HowHotelsAndResortsCanGetMoreDirectBookings from "./pages/Blogs/how-hotels-and-resorts-can-get-more-direct-bookings";
+import HowMuchDoesAWebsiteCostInNashik from "./pages/Blogs/how-much-does-a-website-cost-in-nashik";
+import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
+import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
+import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -144,8 +148,11 @@ const App = () => {
               <Route path="/how-to-get-my-business-on-first-page-of-google-in-nashik" element={<HowToGetMyBusinessOnFirstPageOfGoogleInNashik />} />
               <Route path="/which-company-provides-complete-digital-marketing-services-for-businesses" element={<WhichCompanyProvidesCompleteDigitalMarketingServicesForBusinesses />} />
               <Route path="/how-can-i-get-more-enquiries-through-my-business-website" element={<HowCanIGetMoreEnquiriesThroughMyBusinessWebsite />} />
-              <Route path="/how-hotels-and-resorts-can-get-more-direct-bookings" element={<HowHotelsAndResortsCanGetMoreDirectBookings />}
-/>
+              <Route path="/how-hotels-and-resorts-can-get-more-direct-bookings" element={<HowHotelsAndResortsCanGetMoreDirectBookings />}/>
+              <Route path="/how-much-does-a-website-cost-in-nashik" element={<HowMuchDoesAWebsiteCostInNashik />}/>
+              <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
+              <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
+              <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />
               <Route
                 path="/best-website-design-company-in-nashik"
                 element={<BestWebsiteDesignCompanyInNashik />}

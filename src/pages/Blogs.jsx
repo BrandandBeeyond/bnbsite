@@ -5,6 +5,38 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 
 const Blogs = () => {
   const blogs = [
+      {
+    name: "Why Choose Brand and Beeyond as Your Digital Marketing Partner?",
+    thumbnail: "/images/blogs/why-choose-brand-and-beeyond-hero.svg",
+    slug: "why-choose-brand-and-beeyond-digital-marketing-partner",
+    blogpara:
+      "Discover how Brand and Beeyond helps businesses grow through digital marketing, SEO, branding, website development and online strategies.",
+    altseo: "digital marketing agency in nashik",
+  },
+  {
+    name: "How Brand and Beeyond Helps Businesses Generate More Online Leads",
+    thumbnail: "/images/blogs/generate-more-online-leads-hero.svg",
+    slug: "brand-and-beeyond-generate-more-online-leads",
+    blogpara:
+      "Learn how Brand and Beeyond helps businesses attract potential customers, increase website enquiries and generate quality leads online.",
+    altseo: "lead generation services in nashik",
+  },
+  {
+    name: "Brand and Beeyond's Guide to Ranking Your Business on Google's First Page",
+    thumbnail: "/images/blogs/google-first-page-ranking-guide-hero.svg",
+    slug: "brand-and-beeyond-guide-to-google-first-page-ranking",
+    blogpara:
+      "Want your business on Google's first page? Explore SEO strategies from Brand and Beeyond to improve search visibility and attract organic traffic.",
+    altseo: "seo services in nashik",
+  },
+    {
+  name: "How Much Does a Website Cost in Nashik? A Complete Pricing Guide for 2026",
+  thumbnail: "/blog-thumbs/website-cost.svg",
+  slug: "how-much-does-a-website-cost-in-nashik",
+  blogpara:
+    "Wondering what a website costs in Nashik? Learn the types of websites, the factors that change the price, hidden costs like hosting and maintenance, and how to compare quotes fairly.",
+  altseo: "Website cost in Nashik pricing guide by Brand and Beeyond web development company",
+},
     {
   name: "How Hotels and Resorts Can Get More Direct Bookings Without Depending Only on Travel Platforms",
   thumbnail: "/blog-thumbs/direct-bookings.svg",
