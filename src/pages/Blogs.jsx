@@ -5,6 +5,22 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 
 const Blogs = () => {
   const blogs = [
+  {
+    name: "How Much Should a Small Business in Nashik Spend on Digital Marketing in 2026? A Practical Budget Guide",
+    thumbnail: "/images/blogs/reverse-marketing-strategy.jpg",
+    slug: "digital-marketing-budget-for-small-business-in-nashik",
+    blogpara:
+      "Not sure how much to spend on digital marketing? Learn budget rules, how to split money across SEO, ads and social media, and how to track ROI for your Nashik business.",
+    altseo: "digital marketing agency in nashik",
+  },
+  {
+    name: "Google Ads vs SEO: Which Is Better for Getting Leads for Your Business in Nashik?",
+    thumbnail: "/images/seo.jpg",
+    slug: "google-ads-vs-seo-which-is-better-for-leads-in-nashik",
+    blogpara:
+      "Google Ads or SEO? Compare speed, cost and lead quality, and learn how to combine both to get steady enquiries for your business in Nashik.",
+    altseo: "seo company in nashik",
+  },
       {
     name: "Why Choose Brand and Beeyond as Your Digital Marketing Partner?",
     thumbnail: "/images/blogs/why-choose-brand-and-beeyond-hero.svg",
