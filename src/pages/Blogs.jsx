@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "How Google Reviews Bring You More Customers (And How to Get More of Them)",
+    thumbnail: "/images/blogs/small-business-google-profile.jpg",
+    slug: "how-google-reviews-bring-more-customers-for-local-businesses",
+    blogpara:
+      "Google reviews build trust and help local rankings. Learn how to get more genuine reviews, reply to them and turn them into customers.",
+    altseo: "google business profile optimization nashik",
+  },
+  {
     name: "How to Plan a Digital Marketing Budget for a Small Business: A Step-by-Step Guide",
     thumbnail: "/images/blogs/google-ads-dashboard-results.jpg",
     slug: "how-to-plan-a-digital-marketing-budget-for-a-small-business",

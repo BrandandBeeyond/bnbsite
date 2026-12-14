@@ -62,6 +62,7 @@ import ChoosingAWebsiteDesigningCompanyInNashik from "./pages/Blogs/choosing-a-w
 import TurningWebsiteVisitorsIntoRealCustomers from "./pages/Blogs/turning-website-visitors-into-real-customers";
 import WhyBlogsAreImportantForBusinessWebsitesInNashik from "./pages/Blogs/why-blogs-are-important-for-business-websites-in-nashik";
 import HowToPlanADigitalMarketingBudgetForASmallBusiness from "./pages/Blogs/how-to-plan-a-digital-marketing-budget-for-a-small-business";
+import HowGoogleReviewsBringMoreCustomersForLocalBusinesses from "./pages/Blogs/how-google-reviews-bring-more-customers-for-local-businesses";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -162,6 +163,7 @@ const App = () => {
               <Route path="/turning-website-visitors-into-real-customers" element={<TurningWebsiteVisitorsIntoRealCustomers />} />
               <Route path="/why-blogs-are-important-for-business-websites-in-nashik" element={<WhyBlogsAreImportantForBusinessWebsitesInNashik />} />
               <Route path="/how-to-plan-a-digital-marketing-budget-for-a-small-business" element={<HowToPlanADigitalMarketingBudgetForASmallBusiness />} />
+              <Route path="/how-google-reviews-bring-more-customers-for-local-businesses" element={<HowGoogleReviewsBringMoreCustomersForLocalBusinesses />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />
