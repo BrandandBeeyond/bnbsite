@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "The Day a Website Became More Than Just an Online Address: Choosing a Website Designing Company in Nashik",
+    thumbnail: "/images/blogs/website-responsive-devices.jpg",
+    slug: "choosing-a-website-designing-company-in-nashik",
+    blogpara:
+      "A website is no longer just an online address. Learn what to look for in a website designing company in Nashik and web development services that turn visitors into real enquiries.",
+    altseo: "website designing company in nashik",
+  },
+  {
     name: "How Much Should a Small Business in Nashik Spend on Digital Marketing in 2026? A Practical Budget Guide",
     thumbnail: "/images/blogs/reverse-marketing-strategy.jpg",
     slug: "digital-marketing-budget-for-small-business-in-nashik",
