@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "What Happens When a Business Starts Blogging? Why Blogs Matter for SEO, Trust and Leads",
+    thumbnail: "/images/blogs/brand-identity-storytelling.jpg",
+    slug: "why-blogs-are-important-for-business-websites-in-nashik",
+    blogpara:
+      "Wondering why blogs matter? Learn what happens when a business starts blogging, and how blogs improve SEO, build trust and bring more leads over time.",
+    altseo: "content marketing in nashik",
+  },
+  {
     name: "Beeyond the Click: Turning Website Visitors into Real Customers",
     thumbnail: "/images/blogs/digital-marketing-laptop.jpg",
     slug: "turning-website-visitors-into-real-customers",
