@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Beeyond the Click: Turning Website Visitors into Real Customers",
+    thumbnail: "/images/blogs/digital-marketing-laptop.jpg",
+    slug: "turning-website-visitors-into-real-customers",
+    blogpara:
+      "Getting clicks is easy, getting customers is not. Learn how clear messaging, trust, easy contact and fast follow-up turn website visitors into real enquiries.",
+    altseo: "increase website enquiries nashik",
+  },
+  {
     name: "The Day a Website Became More Than Just an Online Address: Choosing a Website Designing Company in Nashik",
     thumbnail: "/images/blogs/website-responsive-devices.jpg",
     slug: "choosing-a-website-designing-company-in-nashik",

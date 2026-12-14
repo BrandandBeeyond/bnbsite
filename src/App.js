@@ -59,6 +59,7 @@ import HowMuchDoesAWebsiteCostInNashik from "./pages/Blogs/how-much-does-a-websi
 import DigitalMarketingBudgetForSmallBusinessInNashik from "./pages/Blogs/digital-marketing-budget-for-small-business-in-nashik";
 import GoogleAdsVsSeoWhichIsBetterForLeadsInNashik from "./pages/Blogs/google-ads-vs-seo-which-is-better-for-leads-in-nashik";
 import ChoosingAWebsiteDesigningCompanyInNashik from "./pages/Blogs/choosing-a-website-designing-company-in-nashik";
+import TurningWebsiteVisitorsIntoRealCustomers from "./pages/Blogs/turning-website-visitors-into-real-customers";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -156,6 +157,7 @@ const App = () => {
               <Route path="/digital-marketing-budget-for-small-business-in-nashik" element={<DigitalMarketingBudgetForSmallBusinessInNashik />} />
               <Route path="/google-ads-vs-seo-which-is-better-for-leads-in-nashik" element={<GoogleAdsVsSeoWhichIsBetterForLeadsInNashik />} />
               <Route path="/choosing-a-website-designing-company-in-nashik" element={<ChoosingAWebsiteDesigningCompanyInNashik />} />
+              <Route path="/turning-website-visitors-into-real-customers" element={<TurningWebsiteVisitorsIntoRealCustomers />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />
