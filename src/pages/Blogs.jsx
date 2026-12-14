@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "How to Plan a Digital Marketing Budget for a Small Business: A Step-by-Step Guide",
+    thumbnail: "/images/blogs/google-ads-dashboard-results.jpg",
+    slug: "how-to-plan-a-digital-marketing-budget-for-a-small-business",
+    blogpara:
+      "Plan your small business digital marketing budget in 7 steps: set goals, split spend across SEO, ads and social media, and track ROI with Brand and Beeyond.",
+    altseo: "digital marketing company in nashik",
+  },
+  {
     name: "What Happens When a Business Starts Blogging? Why Blogs Matter for SEO, Trust and Leads",
     thumbnail: "/images/blogs/brand-identity-storytelling.jpg",
     slug: "why-blogs-are-important-for-business-websites-in-nashik",
