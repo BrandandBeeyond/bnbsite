@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "WhatsApp for Business: How to Turn Everyday Chats into Paying Customers",
+    thumbnail: "/images/blogs/whatsapp-01-why-whatsapp.svg",
+    slug: "whatsapp-for-business-turn-chats-into-customers",
+    blogpara:
+      "Learn how small businesses can use WhatsApp to get leads, reply faster, follow up smartly and track every chat like a real lead.",
+    altseo: "whatsapp lead generation nashik",
+  },
+  {
     name: "How Google Reviews Bring You More Customers (And How to Get More of Them)",
     thumbnail: "/images/blogs/small-business-google-profile.jpg",
     slug: "how-google-reviews-bring-more-customers-for-local-businesses",
