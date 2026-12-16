@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6F8FF"/><stop offset="1" stop-color="#DCE5FF"/></linearGradient>
+<linearGradient id="blob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F46E5" stop-opacity=".35"/><stop offset="1" stop-color="#4F46E5" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2B2F7E" flood-opacity=".16"/></filter></defs>
+<style>@keyframes k1{0%,18.0%{opacity:0;transform:scale(.8)}23.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k1{animation:k1 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k2{0%,36.0%{opacity:0;transform:scale(.8)}41.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k2{animation:k2 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k3{0%,54.0%{opacity:0;transform:scale(.8)}59.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k3{animation:k3 10s ease infinite;transform-box:fill-box;transform-origin:center}</style>
+<rect width="1200" height="630" fill="url(#bg)"/><pattern id="dp" width="48" height="48" patternUnits="userSpaceOnUse"><circle cx="30" cy="30" r="2.2" fill="#C7D2FE"/></pattern><rect width="1200" height="630" fill="url(#dp)"/>
+<circle cx="1140" cy="40" r="170" fill="url(#blob)" opacity=".22"/><circle cx="20" cy="640" r="150" fill="#7C3AED" opacity=".12"/>
+<rect x="70" y="84" width="272" height="42" rx="21" fill="#fff" stroke="#4F46E5" stroke-width="2"/><circle cx="92" cy="105" r="6" fill="#FF6B6B"/>
+<text x="108" y="112" font-size="19" font-weight="800" fill="#4F46E5" letter-spacing="1.4">07  COMPARE QUOTES</text>
+<text x="70" y="226" font-size="46" font-weight="800" fill="#1B2559">Compare quotes</text>
+<text x="70" y="284" font-size="46" font-weight="800" fill="#4F46E5">like a pro</text>
+<text x="70" y="342" font-size="25" fill="#5B6794">Scope matters more than price.</text>
+<rect x="70" y="538" width="290" height="42" rx="21" fill="#1B2559"/><text x="215" y="565" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="620" y="130" width="160" height="300" rx="22" fill="#fff"/></g><text x="700" y="172" font-size="21" font-weight="800" fill="#1B2559" text-anchor="middle">Quote A</text>
+<rect x="642" y="200" width="116" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="642" y="234" width="86" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="642" y="268" width="116" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="642" y="302" width="86" height="12" rx="6" fill="#E6EBFF"/>
+<g class="k1"><circle cx="700" cy="392" r="20" fill="#E5E7EB"/><rect x="688" y="390" width="24" height="5" rx="2.5" fill="#9CA3AF"/></g>
+<g filter="url(#sh)"><rect x="796" y="130" width="160" height="300" rx="22" fill="#fff"/></g><text x="876" y="172" font-size="21" font-weight="800" fill="#1B2559" text-anchor="middle">Quote B</text>
+<rect x="818" y="200" width="116" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="818" y="234" width="86" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="818" y="268" width="116" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="818" y="302" width="86" height="12" rx="6" fill="#E6EBFF"/>
+<g class="k2"><circle cx="876" cy="392" r="20" fill="#14B8A6"/><path d="M868 392 l6 7 l11 -13" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#sh)"><rect x="972" y="130" width="160" height="300" rx="22" fill="#fff"/></g><text x="1052" y="172" font-size="21" font-weight="800" fill="#1B2559" text-anchor="middle">Quote C</text>
+<rect x="994" y="200" width="116" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="994" y="234" width="86" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="994" y="268" width="116" height="12" rx="6" fill="#E6EBFF"/>
+<rect x="994" y="302" width="86" height="12" rx="6" fill="#E6EBFF"/>
+<g class="k3"><circle cx="1052" cy="392" r="20" fill="#E5E7EB"/><rect x="1040" y="390" width="24" height="5" rx="2.5" fill="#9CA3AF"/></g>
+<g><circle cx="0" cy="0" r="46" fill="#fff" fill-opacity=".35" stroke="#4F46E5" stroke-width="9"/><line x1="33" y1="33" x2="72" y2="72" stroke="#4F46E5" stroke-width="11" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="680 250;840 250;1000 250;840 250;680 250" keyTimes="0;.25;.5;.75;1" dur="10s" repeatCount="indefinite"/></g>
+<text x="880" y="490" font-size="22" font-weight="800" fill="#1B2559" text-anchor="middle">Check scope, reports and support</text>
+</svg>

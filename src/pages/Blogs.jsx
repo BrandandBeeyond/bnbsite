@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "How Much Does SEO Cost in Nashik? What Affects the Price and What You Should Get",
+    thumbnail: "/images/blogs/seo-cost-01-what-decides-price.svg",
+    slug: "how-much-does-seo-cost-in-nashik",
+    blogpara:
+      "SEO pricing in Nashik depends on competition, scope and goals. Learn pricing models, what a good package includes, red flags and how to compare quotes.",
+    altseo: "seo services in nashik",
+  },
+  {
     name: "WhatsApp for Business: How to Turn Everyday Chats into Paying Customers",
     thumbnail: "/images/blogs/whatsapp-01-why-whatsapp.svg",
     slug: "whatsapp-for-business-turn-chats-into-customers",
