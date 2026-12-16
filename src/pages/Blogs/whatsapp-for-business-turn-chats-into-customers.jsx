@@ -305,8 +305,8 @@ const articleSchema = {
   headline: TITLE,
   description: meta.description,
   image: `${SITE}/images/blogs/whatsapp-og.png`,
-  datePublished: "2026-12-14",
-  dateModified: "2026-12-14",
+  datePublished: "2026-12-16",
+  dateModified: "2026-12-16",
   mainEntityOfPage: pageUrl,
   inLanguage: "en-IN",
   author: { "@type": "Organization", name: "Brand and Beeyond" },
@@ -357,7 +357,7 @@ export default function WhatsAppForBusinessTurnChatsIntoCustomers() {
         <article className="wc-wrap">
           <div className="wc-meta">
             <Link to="/blogs">Back to Blogs</Link>
-            <span>14 December 2026</span>
+            <span>16 December 2026</span>
             <span>By Brand and Beeyond</span>
             <span>8 min read</span>
           </div>
