@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1FFFA"/><stop offset="1" stop-color="#C6F1E3"/></linearGradient>
+<linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A2F"/><stop offset="1" stop-color="#FFB347"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#0B3B3C" flood-opacity=".16"/></filter></defs>
+<style>@keyframes k1{0%,10.0%{opacity:0;transform:scale(.8)}15.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k1{animation:k1 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k2{0%,26.0%{opacity:0;transform:scale(.8)}31.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k2{animation:k2 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k3{0%,42.0%{opacity:0;transform:scale(.8)}47.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k3{animation:k3 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k4{0%,58.0%{opacity:0;transform:scale(.8)}63.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k4{animation:k4 10s ease infinite;transform-box:fill-box;transform-origin:center}</style>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<text x="40" y="520" font-size="360" font-weight="900" fill="#0F9D8A" opacity=".08">02</text>
+<path d="M0 0 H1200 V70 C900 30 600 110 300 60 C150 36 60 50 0 70z" fill="#0F9D8A" opacity=".10"/>
+<rect x="70" y="100" width="240" height="40" rx="20" fill="#0F9D8A"/>
+<text x="88" y="127" font-size="18" font-weight="800" fill="#fff" letter-spacing="1.3">02  WHAT'S INSIDE</text>
+<text x="70" y="226" font-size="46" font-weight="800" fill="#0B3B3C">The parts of a</text>
+<text x="70" y="284" font-size="46" font-weight="800" fill="#FF7A2F">page that converts</text>
+<path d="M72 312 q20 -12 40 0 t40 0 t40 0 t40 0" stroke="#0F9D8A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="70" y="362" font-size="25" fill="#4B6B6D">Four things do most of the work.</text>
+<polygon points="86,552 99,545 112,552 112,566 99,573 86,566" fill="#FF7A2F"/><text x="126" y="568" font-size="21" font-weight="800" fill="#0B3B3C">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="620" y="80" width="520" height="440" rx="20" fill="#fff"/></g><path d="M620 100 a20 20 0 0 1 20 -20 h480 a20 20 0 0 1 20 20 v22 h-520z" fill="#D5F3EA"/><circle cx="642" cy="100" r="6" fill="#FF8E8E"/><circle cx="662" cy="100" r="6" fill="#FBBF24"/><circle cx="682" cy="100" r="6" fill="#6FD8A5"/>
+<rect x="650" y="176" width="230" height="22" rx="11.0" fill="#B9E4D9"/><rect x="650" y="210" width="300" height="13" rx="6.5" fill="#D9E8E4"/><rect x="650" y="232" width="250" height="13" rx="6.5" fill="#D9E8E4"/><rect x="650" y="268" width="250" height="104" rx="14" fill="#D5F3EA"/>
+<rect x="920" y="176" width="190" height="210" rx="16" fill="#F4FBF8" stroke="#BFE5DB" stroke-width="2"/><rect x="938" y="194" width="100" height="12" rx="6.0" fill="#D9E8E4"/><rect x="938" y="216" width="154" height="28" rx="8" fill="#fff" stroke="#CDEBE3"/><rect x="938" y="254" width="154" height="28" rx="8" fill="#fff" stroke="#CDEBE3"/><rect x="938" y="326" width="154" height="44" rx="22" fill="url(#og)"/>
+<rect x="650" y="440" width="460" height="64" rx="14" fill="#F4FBF8" stroke="#BFE5DB" stroke-width="2"/>
+<polygon points="676.0,455.0 678.9,462.0 686.5,462.6 680.7,467.5 682.5,474.9 676.0,470.9 669.5,474.9 671.3,467.5 665.5,462.6 673.1,462.0" fill="#FBBF24"/>
+<polygon points="706.0,455.0 708.9,462.0 716.5,462.6 710.7,467.5 712.5,474.9 706.0,470.9 699.5,474.9 701.3,467.5 695.5,462.6 703.1,462.0" fill="#FBBF24"/>
+<polygon points="736.0,455.0 738.9,462.0 746.5,462.6 740.7,467.5 742.5,474.9 736.0,470.9 729.5,474.9 731.3,467.5 725.5,462.6 733.1,462.0" fill="#FBBF24"/>
+<polygon points="766.0,455.0 768.9,462.0 776.5,462.6 770.7,467.5 772.5,474.9 766.0,470.9 759.5,474.9 761.3,467.5 755.5,462.6 763.1,462.0" fill="#FBBF24"/>
+<polygon points="796.0,455.0 798.9,462.0 806.5,462.6 800.7,467.5 802.5,474.9 796.0,470.9 789.5,474.9 791.3,467.5 785.5,462.6 793.1,462.0" fill="#FBBF24"/>
+<rect x="836" y="458" width="230" height="10" rx="5.0" fill="#D9E8E4"/><rect x="676" y="484" width="380" height="9" rx="4.5" fill="#CDEBE3"/>
+<g class="k1"><g filter="url(#sh)"><rect x="650" y="128" width="216" height="38" rx="19" fill="#fff"/></g><circle cx="670" cy="147" r="13" fill="#FF7A2F"/><text x="670" y="153" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">1</text><text x="692" y="153" font-size="17" font-weight="800" fill="#0B3B3C">Clear headline</text></g>
+<g class="k2"><g filter="url(#sh)"><rect x="930" y="128" width="172" height="38" rx="19" fill="#fff"/></g><circle cx="950" cy="147" r="13" fill="#FF7A2F"/><text x="950" y="153" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">2</text><text x="972" y="153" font-size="17" font-weight="800" fill="#0B3B3C">Short form</text></g>
+<g class="k3"><g filter="url(#sh)"><rect x="650" y="396" width="117" height="38" rx="19" fill="#fff"/></g><circle cx="670" cy="415" r="13" fill="#FF7A2F"/><text x="670" y="421" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">3</text><text x="692" y="421" font-size="17" font-weight="800" fill="#0B3B3C">Proof</text></g>
+<g class="k4"><g filter="url(#sh)"><rect x="930" y="396" width="172" height="38" rx="19" fill="#fff"/></g><circle cx="950" cy="415" r="13" fill="#FF7A2F"/><text x="950" y="421" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">4</text><text x="972" y="421" font-size="17" font-weight="800" fill="#0B3B3C">One button</text></g>
+</svg>

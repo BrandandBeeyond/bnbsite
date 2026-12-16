@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Why Your Ads Need a Landing Page (And How to Build One That Converts)",
+    thumbnail: "/images/blogs/landing-01-ad-to-landing-page.svg",
+    slug: "why-your-ads-need-a-landing-page",
+    blogpara:
+      "Sending ad clicks to your homepage wastes money. Learn what a landing page is, what makes it convert and how to test and improve it.",
+    altseo: "landing page design nashik",
+  },
+  {
     name: "How Much Does SEO Cost in Nashik? What Affects the Price and What You Should Get",
     thumbnail: "/images/blogs/seo-cost-01-what-decides-price.svg",
     slug: "how-much-does-seo-cost-in-nashik",
