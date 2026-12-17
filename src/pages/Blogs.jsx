@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Print Media Design in Nashik: Why Brochures, Flyers and Packaging Still Win Customers",
+    thumbnail: "/images/blogs/print-01-print-still-works.svg",
+    slug: "print-media-design-in-nashik-why-print-still-works",
+    blogpara:
+      "Brochures, flyers, cards and packaging still build trust. Learn what to print, how to link print to digital with QR codes and how to avoid costly mistakes.",
+    altseo: "print media design in nashik",
+  },
+  {
     name: "Why Your Ads Need a Landing Page (And How to Build One That Converts)",
     thumbnail: "/images/blogs/landing-01-ad-to-landing-page.svg",
     slug: "why-your-ads-need-a-landing-page",
