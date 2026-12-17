@@ -67,6 +67,7 @@ import WhatsAppForBusinessTurnChatsIntoCustomers from "./pages/Blogs/whatsapp-fo
 import HowMuchDoesSeoCostInNashik from "./pages/Blogs/how-much-does-seo-cost-in-nashik";
 import WhyYourAdsNeedALandingPage from "./pages/Blogs/why-your-ads-need-a-landing-page";
 import PrintMediaDesignInNashikWhyPrintStillWorks from "./pages/Blogs/print-media-design-in-nashik-why-print-still-works";
+import BeeyondLikesSocialMediaMarketingThatBringsLeads from "./pages/Blogs/beeyond-likes-social-media-marketing-that-brings-leads";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -172,6 +173,7 @@ const App = () => {
               <Route path="/how-much-does-seo-cost-in-nashik" element={<HowMuchDoesSeoCostInNashik />} />
               <Route path="/why-your-ads-need-a-landing-page" element={<WhyYourAdsNeedALandingPage />} />
               <Route path="/print-media-design-in-nashik-why-print-still-works" element={<PrintMediaDesignInNashikWhyPrintStillWorks />} />
+              <Route path="/beeyond-likes-social-media-marketing-that-brings-leads" element={<BeeyondLikesSocialMediaMarketingThatBringsLeads />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />

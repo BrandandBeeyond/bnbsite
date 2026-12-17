@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Beeyond Likes: How Social Media Marketing Brings Real Leads to Nashik Businesses",
+    thumbnail: "/images/blogs/social-01-likes-vs-leads.svg",
+    slug: "beeyond-likes-social-media-marketing-that-brings-leads",
+    blogpara:
+      "Likes do not pay the bills. Learn how Nashik businesses can get real leads from social media with clear goals, a strong profile, smart content and fast follow-up.",
+    altseo: "social media marketing in nashik",
+  },
+  {
     name: "Print Media Design in Nashik: Why Brochures, Flyers and Packaging Still Win Customers",
     thumbnail: "/images/blogs/print-01-print-still-works.svg",
     slug: "print-media-design-in-nashik-why-print-still-works",
