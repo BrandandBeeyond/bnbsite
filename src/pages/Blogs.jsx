@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Which Digital Marketing Service Does Your Business Need First? A Simple Guide to Brand and Beeyond's Services",
+    thumbnail: "/images/blogs/service-01-start-here.svg",
+    slug: "which-digital-marketing-service-does-your-business-need-first",
+    blogpara:
+      "Not sure where to start? A simple guide to SEO, websites, branding, social media, ads and print, and which Brand and Beeyond service solves which problem.",
+    altseo: "digital marketing services in nashik",
+  },
+  {
     name: "Beeyond Likes: How Social Media Marketing Brings Real Leads to Nashik Businesses",
     thumbnail: "/images/blogs/social-01-likes-vs-leads.svg",
     slug: "beeyond-likes-social-media-marketing-that-brings-leads",

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6FFEE"/><stop offset="1" stop-color="#D3F0BC"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6B4A"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#14532D" flood-opacity=".16"/></filter></defs>
+<style></style>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<path d="M-20 560 C 200 500, 380 620, 600 560 S 1000 500, 1220 560 V640 H-20z" fill="#84CC16" opacity=".18"/>
+<circle cx="1130" cy="60" r="180" fill="#84CC16" opacity=".22"/>
+<circle cx="104" cy="112" r="34" fill="url(#gr)"/><text x="104" y="124" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">02</text>
+<rect x="156" y="94" width="152" height="38" rx="19" fill="#fff" stroke="#14532D" stroke-width="2"/><text x="176" y="120" font-size="17" font-weight="800" fill="#14532D" letter-spacing="1.3">NOT FOUND</text>
+<text x="70" y="236" font-size="44" font-weight="800" fill="#14532D">Not found on</text>
+<text x="70" y="292" font-size="44" font-weight="800" fill="#FF6B4A">Google?</text>
+<path d="M72 322 h120" stroke="#14532D" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+<text x="70" y="372" font-size="24" fill="#4D6B55">SEO and Google Business Profile.</text>
+<rect x="70" y="536" width="318" height="42" rx="21" fill="#14532D"/><circle cx="96" cy="557" r="9" fill="#84CC16"/><text x="116" y="564" font-size="19" font-weight="700" fill="#fff">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="630" y="70" width="500" height="470" rx="22" fill="#fff"/></g>
+<rect x="656" y="96" width="448" height="50" rx="25" fill="#E3F5D2"/><circle cx="684" cy="121" r="10" fill="none" stroke="#14532D" stroke-width="4"/><line x1="691" y1="128" x2="699" y2="136" stroke="#14532D" stroke-width="4" stroke-linecap="round"/><text x="716" y="128" font-size="20" fill="#4D6B55">your service near me</text>
+<g><rect x="656" y="170" width="448" height="96" rx="16" fill="#F4FAEE"/><path d="M690 238 c-14 -16 -22 -26 -22 -38 a22 22 0 0 1 44 0 c0 12 -8 22 -22 38z" fill="#9DB5A6"/><circle cx="690" cy="200" r="8" fill="#fff"/><text x="730" y="210" font-size="22" font-weight="800" fill="#14532D">Competitor A</text><rect x="730" y="224" width="200" height="10" rx="5.0" fill="#D4E8C6"/><rect x="730" y="242" width="140" height="8" rx="4.0" fill="#D4E8C6"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 112;0 112;0 0" keyTimes="0;.25;.5;.9;1" dur="10s" repeatCount="indefinite"/></g>
+<g><rect x="656" y="282" width="448" height="96" rx="16" fill="#F4FAEE"/><path d="M690 350 c-14 -16 -22 -26 -22 -38 a22 22 0 0 1 44 0 c0 12 -8 22 -22 38z" fill="#9DB5A6"/><circle cx="690" cy="312" r="8" fill="#fff"/><text x="730" y="322" font-size="22" font-weight="800" fill="#14532D">Competitor B</text><rect x="730" y="336" width="200" height="10" rx="5.0" fill="#D4E8C6"/><rect x="730" y="354" width="140" height="8" rx="4.0" fill="#D4E8C6"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 112;0 112;0 0" keyTimes="0;.25;.5;.9;1" dur="10s" repeatCount="indefinite"/></g>
+<g><rect x="656" y="394" width="448" height="96" rx="16" fill="#FFF3E8" stroke="#FF6B4A" stroke-width="3"/><path d="M690 462 c-14 -16 -22 -26 -22 -38 a22 22 0 0 1 44 0 c0 12 -8 22 -22 38z" fill="#FF6B4A"/><circle cx="690" cy="424" r="8" fill="#fff"/><text x="730" y="434" font-size="22" font-weight="800" fill="#14532D">Your Business</text><rect x="730" y="448" width="200" height="10" rx="5.0" fill="#D4E8C6"/><rect x="730" y="466" width="140" height="8" rx="4.0" fill="#D4E8C6"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -224;0 -224;0 0" keyTimes="0;.25;.5;.9;1" dur="10s" repeatCount="indefinite"/></g>
+</svg>

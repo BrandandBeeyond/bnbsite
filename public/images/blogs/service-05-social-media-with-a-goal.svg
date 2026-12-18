@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6FFEE"/><stop offset="1" stop-color="#D3F0BC"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6B4A"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#14532D" flood-opacity=".16"/></filter></defs>
+<style>@keyframes k1{0%,20.0%{opacity:0;transform:translateX(26px)}25.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k1{animation:k1 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k2{0%,40.0%{opacity:0;transform:translateX(-26px)}45.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k2{animation:k2 10s ease infinite;transform-box:fill-box;transform-origin:center}</style>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<path d="M-20 560 C 200 500, 380 620, 600 560 S 1000 500, 1220 560 V640 H-20z" fill="#84CC16" opacity=".18"/>
+<circle cx="1130" cy="60" r="180" fill="#84CC16" opacity=".22"/>
+<circle cx="104" cy="112" r="34" fill="url(#gr)"/><text x="104" y="124" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">05</text>
+<rect x="156" y="94" width="140" height="38" rx="19" fill="#fff" stroke="#14532D" stroke-width="2"/><text x="176" y="120" font-size="17" font-weight="800" fill="#14532D" letter-spacing="1.3">NO LEADS</text>
+<text x="70" y="236" font-size="44" font-weight="800" fill="#14532D">Posting, but no</text>
+<text x="70" y="292" font-size="44" font-weight="800" fill="#FF6B4A">leads?</text>
+<path d="M72 322 h120" stroke="#14532D" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+<text x="70" y="372" font-size="24" fill="#4D6B55">Social media with a goal.</text>
+<rect x="70" y="536" width="318" height="42" rx="21" fill="#14532D"/><circle cx="96" cy="557" r="9" fill="#84CC16"/><text x="116" y="564" font-size="19" font-weight="700" fill="#fff">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="690" y="70" width="300" height="480" rx="40" fill="#fff"/></g>
+<rect x="760" y="86" width="160" height="8" rx="4" fill="#D4E8C6"/><circle cx="730" cy="134" r="20" fill="url(#gr)"/><rect x="764" y="124" width="110" height="10" rx="5.0" fill="#14532D"/><rect x="764" y="142" width="70" height="8" rx="4.0" fill="#D4E8C6"/><rect x="710" y="170" width="260" height="190" rx="14" fill="#E3F5D2"/>
+<g><path d="M840 290 C 808 266, 800 240, 818 228 C 830 220, 840 228, 840 234 C 840 228, 850 220, 862 228 C 880 240, 872 266, 840 290z" fill="#FF6B4A"/><animateTransform attributeName="transform" type="scale" values="1;1.12;1" dur="1.4s" repeatCount="indefinite" additive="sum"/></g>
+<rect x="710" y="380" width="200" height="10" rx="5.0" fill="#D4E8C6"/><rect x="710" y="400" width="150" height="10" rx="5.0" fill="#D4E8C6"/><circle cx="730" cy="470" r="16" fill="#E3F5D2"/><circle cx="780" cy="470" r="16" fill="#E3F5D2"/><circle cx="830" cy="470" r="16" fill="#E3F5D2"/>
+<g class="k1"><g filter="url(#sh)"><rect x="940" y="200" width="200" height="86" rx="20" fill="#fff"/></g><circle cx="976" cy="243" r="20" fill="#14B8A6"/><path d="M968 243 l6 7 l11 -13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="1008" y="236" font-size="17" font-weight="800" fill="#14532D">New enquiry</text><text x="1008" y="258" font-size="15" fill="#4D6B55">from your post</text></g>
+<g class="k2"><g filter="url(#sh)"><rect x="620" y="330" width="170" height="64" rx="18" fill="#fff"/></g><text x="705" y="360" font-size="16" font-weight="800" fill="#14532D" text-anchor="middle">Link in bio</text><text x="705" y="380" font-size="14" fill="#4D6B55" text-anchor="middle">clicked 12 times</text></g>
+</svg>
