@@ -69,6 +69,7 @@ import WhyYourAdsNeedALandingPage from "./pages/Blogs/why-your-ads-need-a-landin
 import PrintMediaDesignInNashikWhyPrintStillWorks from "./pages/Blogs/print-media-design-in-nashik-why-print-still-works";
 import BeeyondLikesSocialMediaMarketingThatBringsLeads from "./pages/Blogs/beeyond-likes-social-media-marketing-that-brings-leads";
 import WhichDigitalMarketingServiceDoesYourBusinessNeedFirst from "./pages/Blogs/which-digital-marketing-service-does-your-business-need-first";
+import NashikSimhasthaKumbh2027DigitalMarketingForLocalBusinesses from "./pages/Blogs/nashik-simhastha-kumbh-2027-digital-marketing-for-local-businesses";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -176,6 +177,7 @@ const App = () => {
               <Route path="/print-media-design-in-nashik-why-print-still-works" element={<PrintMediaDesignInNashikWhyPrintStillWorks />} />
               <Route path="/beeyond-likes-social-media-marketing-that-brings-leads" element={<BeeyondLikesSocialMediaMarketingThatBringsLeads />} />
               <Route path="/which-digital-marketing-service-does-your-business-need-first" element={<WhichDigitalMarketingServiceDoesYourBusinessNeedFirst />} />
+              <Route path="/nashik-simhastha-kumbh-2027-digital-marketing-for-local-businesses" element={<NashikSimhasthaKumbh2027DigitalMarketingForLocalBusinesses />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />

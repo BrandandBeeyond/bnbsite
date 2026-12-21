@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Nashik Simhastha Kumbh 2027: How Local Businesses Can Get Their Digital Marketing Ready",
+    thumbnail: "/images/blogs/kumbh-01-timeline.svg",
+    slug: "nashik-simhastha-kumbh-2027-digital-marketing-for-local-businesses",
+    blogpara:
+      "The Simhastha Kumbh is a once-in-12-years moment for Nashik. Learn how hotels, restaurants, shops and services can get found, booked and trusted online.",
+    altseo: "nashik kumbh mela 2027 marketing",
+  },
+  {
     name: "Which Digital Marketing Service Does Your Business Need First? A Simple Guide to Brand and Beeyond's Services",
     thumbnail: "/images/blogs/service-01-start-here.svg",
     slug: "which-digital-marketing-service-does-your-business-need-first",
