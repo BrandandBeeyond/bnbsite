@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Digital Marketing Plan for 2027: A Simple Checklist for Nashik Businesses",
+    thumbnail: "/images/blogs/plan-01-planning-desk.jpg",
+    slug: "digital-marketing-plan-2027-checklist-for-nashik-businesses",
+    blogpara:
+      "Plan your 2027 digital marketing in one afternoon. A simple checklist for Nashik businesses covering goals, website, Google profile, content, budget and tracking.",
+    altseo: "digital marketing plan 2027 nashik",
+  },
+  {
     name: "Nashik Simhastha Kumbh 2027: How Local Businesses Can Get Their Digital Marketing Ready",
     thumbnail: "/images/blogs/kumbh-01-timeline.svg",
     slug: "nashik-simhastha-kumbh-2027-digital-marketing-for-local-businesses",
