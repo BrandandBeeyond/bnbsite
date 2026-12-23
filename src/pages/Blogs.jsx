@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "Why Is My Website Slow? 5 Common Causes and How to Fix Them",
+    thumbnail: "/images/blogs/speed-01-speed-gauge.svg",
+    slug: "why-is-my-website-slow-causes-and-fixes",
+    blogpara:
+      "A slow website loses visitors, enquiries and Google rankings. Learn the 5 most common causes of slow websites, how to test your speed and how to fix each one.",
+    altseo: "website speed optimization nashik",
+  },
+  {
     name: "Digital Marketing Plan for 2027: A Simple Checklist for Nashik Businesses",
     thumbnail: "/images/blogs/plan-01-planning-desk.jpg",
     slug: "digital-marketing-plan-2027-checklist-for-nashik-businesses",

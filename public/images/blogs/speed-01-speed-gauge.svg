@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#DBE7F7"/></linearGradient>
+<pattern id="st" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="22" stroke="#CBD9EE" stroke-width="2"/></pattern>
+<linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A00"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#0F172A" flood-opacity=".14"/></filter></defs>
+<style></style>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#st)" opacity=".45"/>
+<circle cx="1130" cy="50" r="180" fill="#FF6A00" opacity=".13"/>
+<rect x="70" y="92" width="192" height="40" rx="8" fill="#0F172A"/><text x="88" y="118" font-size="17" font-weight="800" fill="#fff" letter-spacing="1.4">SPEED MATTERS</text><rect x="254" y="92" width="8" height="40" rx="2" fill="#FF6A00"/>
+<text x="70" y="232" font-size="44" font-weight="800" fill="#0F172A">Slow websites</text>
+<text x="70" y="288" font-size="44" font-weight="800" fill="#FF6A00">lose customers</text>
+<rect x="70" y="312" width="130" height="6" rx="3" fill="#1D4ED8"/>
+<text x="70" y="366" font-size="24" fill="#475569">Every second counts on mobile.</text>
+<rect x="70" y="534" width="326" height="42" rx="21" fill="#0F172A"/><circle cx="96" cy="555" r="9" fill="#FF6A00"/><text x="116" y="562" font-size="19" font-weight="700" fill="#fff">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="630" y="90" width="500" height="420" rx="28" fill="#fff"/></g>
+<path d="M730 360 A150 150 0 0 1 828 219" stroke="#EF4444" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M828 219 A150 150 0 0 1 932 219" stroke="#F59E0B" stroke-width="30" fill="none"/><path d="M932 219 A150 150 0 0 1 1030 360" stroke="#16A34A" stroke-width="30" fill="none" stroke-linecap="round"/>
+<text x="730" y="400" font-size="20" fill="#475569" text-anchor="middle">Slow</text><text x="1030" y="400" font-size="20" fill="#475569" text-anchor="middle">Fast</text><text x="880" y="448" font-size="30" font-weight="800" fill="#0F172A" text-anchor="middle">Website speed</text>
+<g><line x1="880" y1="360" x2="760" y2="360" stroke="#0F172A" stroke-width="9" stroke-linecap="round"/><circle cx="880" cy="360" r="16" fill="#0F172A"/><animateTransform attributeName="transform" type="rotate" values="0 880 360;0 880 360;150 880 360;150 880 360;0 880 360" keyTimes="0;.1;.5;.9;1" dur="10s" repeatCount="indefinite"/></g>
+</svg>
