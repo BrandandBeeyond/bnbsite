@@ -1,5 +1,5 @@
 import React from "react";
-import { Helmet } from "react-helmet-async"; // change to "react-helmet" if your other blogs use that
+import { Helmet } from "react-helmet-async"; 
 import HexCanvas from "../../components/hexcanvas/HexCanvas";
 
 const pageUrl = "https://brandandbeeyond.com/blogs/how-to-get-my-business-on-first-page-of-google-in-nashik";
