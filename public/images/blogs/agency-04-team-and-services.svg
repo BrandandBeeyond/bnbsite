@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="pn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BE185D"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient>
+<pattern id="dt" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.8" fill="#F2D3C0"/></pattern>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#3B1030" flood-opacity=".16"/></filter></defs>
+<style>@keyframes k1{0%,7.0%{opacity:0;transform:scale(.8)}12.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k1{animation:k1 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k2{0%,19.0%{opacity:0;transform:scale(.8)}24.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k2{animation:k2 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k3{0%,31.0%{opacity:0;transform:scale(.8)}36.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k3{animation:k3 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k4{0%,43.0%{opacity:0;transform:scale(.8)}48.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k4{animation:k4 10s ease infinite;transform-box:fill-box;transform-origin:center}@keyframes k5{0%,50.0%{opacity:0;transform:scale(.8)}55.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k5{animation:k5 10s ease infinite;transform-box:fill-box;transform-origin:center}</style>
+<rect width="1200" height="630" fill="#FFF7F0"/><rect width="1200" height="630" fill="url(#dt)"/>
+<path d="M0 0 H520 C 560 140, 480 220, 540 330 C 590 430, 520 540, 548 630 H0z" fill="url(#pn)"/>
+<circle cx="60" cy="560" r="130" fill="#fff" opacity=".10"/><circle cx="470" cy="70" r="90" fill="#fff" opacity=".10"/>
+<rect x="60" y="92" width="196" height="40" rx="20" fill="none" stroke="#fff" stroke-width="2.5"/><text x="80" y="118" font-size="17" font-weight="800" fill="#fff" letter-spacing="1.4">QUESTIONS 5-6</text>
+<text x="60" y="228" font-size="42" font-weight="800" fill="#fff">Who does the work,</text>
+<text x="60" y="282" font-size="42" font-weight="800" fill="#FFE2C9">and under one roof?</text>
+<rect x="60" y="308" width="110" height="6" rx="3" fill="#fff"/>
+<text x="60" y="362" font-size="23" fill="#FFE9DA">Know the team behind you.</text>
+<rect x="60" y="520" width="326" height="42" rx="21" fill="#fff"/><circle cx="86" cy="541" r="9" fill="#FF8A3D"/><text x="106" y="548" font-size="19" font-weight="800" fill="#BE185D">Brand and Beeyond | Nashik</text>
+<g class="k1"><g filter="url(#sh)"><circle cx="720" cy="200" r="70" fill="#fff"/></g><circle cx="720" cy="180" r="22" fill="#BE185D"/><path d="M682 240 a38 30 0 0 1 76 0z" fill="#BE185D"/><text x="720" y="290" font-size="20" font-weight="800" fill="#3B1030" text-anchor="middle">Strategy</text></g>
+<g class="k2"><g filter="url(#sh)"><circle cx="950" cy="200" r="70" fill="#fff"/></g><circle cx="950" cy="180" r="22" fill="#FF8A3D"/><path d="M912 240 a38 30 0 0 1 76 0z" fill="#FF8A3D"/><text x="950" y="290" font-size="20" font-weight="800" fill="#3B1030" text-anchor="middle">Design</text></g>
+<g class="k3"><g filter="url(#sh)"><circle cx="720" cy="390" r="70" fill="#fff"/></g><circle cx="720" cy="370" r="22" fill="#0EA5A4"/><path d="M682 430 a38 30 0 0 1 76 0z" fill="#0EA5A4"/><text x="720" y="480" font-size="20" font-weight="800" fill="#3B1030" text-anchor="middle">Develop</text></g>
+<g class="k4"><g filter="url(#sh)"><circle cx="950" cy="390" r="70" fill="#fff"/></g><circle cx="950" cy="370" r="22" fill="#F5B301"/><path d="M912 430 a38 30 0 0 1 76 0z" fill="#F5B301"/><text x="950" y="480" font-size="20" font-weight="800" fill="#3B1030" text-anchor="middle">Ads and SEO</text></g>
+<g class="k5"><rect x="640" y="508" width="450" height="46" rx="23" fill="url(#pn)"/><text x="865" y="539" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">One team, one plan</text></g>
+</svg>

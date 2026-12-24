@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "How to Choose a Digital Marketing Agency in Nashik: 10 Questions to Ask Before You Hire",
+    thumbnail: "/images/blogs/agency-01-compare.svg",
+    slug: "how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask",
+    blogpara:
+      "10 questions to ask before you hire a digital marketing agency in Nashik, what good answers look like, red flags and a simple scorecard to compare agencies.",
+    altseo: "digital marketing agency in nashik",
+  },
+  {
     name: "Why Is My Website Slow? 5 Common Causes and How to Fix Them",
     thumbnail: "/images/blogs/speed-01-speed-gauge.svg",
     slug: "why-is-my-website-slow-causes-and-fixes",

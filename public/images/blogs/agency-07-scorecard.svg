@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="pn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BE185D"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient>
+<pattern id="dt" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1.8" fill="#F2D3C0"/></pattern>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#3B1030" flood-opacity=".16"/></filter></defs>
+<style>@keyframes k1{0%,46.0%{opacity:0;transform:scale(.8)}51.0%{opacity:1;transform:none}90%{opacity:1;transform:none}100%{opacity:0}}.k1{animation:k1 10s ease infinite;transform-box:fill-box;transform-origin:center}</style>
+<rect width="1200" height="630" fill="#FFF7F0"/><rect width="1200" height="630" fill="url(#dt)"/>
+<path d="M0 0 H520 C 560 140, 480 220, 540 330 C 590 430, 520 540, 548 630 H0z" fill="url(#pn)"/>
+<circle cx="60" cy="560" r="130" fill="#fff" opacity=".10"/><circle cx="470" cy="70" r="90" fill="#fff" opacity=".10"/>
+<rect x="60" y="92" width="112" height="40" rx="20" fill="none" stroke="#fff" stroke-width="2.5"/><text x="80" y="118" font-size="17" font-weight="800" fill="#fff" letter-spacing="1.4">DECIDE</text>
+<text x="60" y="228" font-size="42" font-weight="800" fill="#fff">Shortlist three</text>
+<text x="60" y="282" font-size="42" font-weight="800" fill="#FFE2C9">and score them</text>
+<rect x="60" y="308" width="110" height="6" rx="3" fill="#fff"/>
+<text x="60" y="362" font-size="23" fill="#FFE9DA">Fit beats the lowest price.</text>
+<rect x="60" y="520" width="326" height="42" rx="21" fill="#fff"/><circle cx="86" cy="541" r="9" fill="#FF8A3D"/><text x="106" y="548" font-size="19" font-weight="800" fill="#BE185D">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="600" y="80" width="540" height="440" rx="24" fill="#fff"/></g>
+<text x="630" y="128" font-size="24" font-weight="800" fill="#3B1030">Score your shortlist</text>
+<text x="630" y="192" font-size="21" font-weight="800" fill="#3B1030">Agency A</text><rect x="630" y="204" width="470" height="22" rx="11" fill="#FFF3F7"/><rect x="630" y="204" width="258" height="22" rx="11" fill="#D8A9BD"><animate attributeName="width" values="0;258;258;0" keyTimes="0;0.20;.9;1" dur="10s" repeatCount="indefinite"/></rect>
+<text x="630" y="284" font-size="21" font-weight="800" fill="#3B1030">Agency B</text><rect x="630" y="296" width="470" height="22" rx="11" fill="#FFF3F7"/><rect x="630" y="296" width="423" height="22" rx="11" fill="#0EA5A4"><animate attributeName="width" values="0;423;423;0" keyTimes="0;0.32;.9;1" dur="10s" repeatCount="indefinite"/></rect>
+<text x="630" y="376" font-size="21" font-weight="800" fill="#3B1030">Agency C</text><rect x="630" y="388" width="470" height="22" rx="11" fill="#FFF3F7"/><rect x="630" y="388" width="329" height="22" rx="11" fill="#D8A9BD"><animate attributeName="width" values="0;329;329;0" keyTimes="0;0.44;.9;1" dur="10s" repeatCount="indefinite"/></rect>
+<g class="k1"><g filter="url(#sh)"><rect x="940" y="228" width="150" height="40" rx="20" fill="#0EA5A4"/></g><text x="1015" y="255" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">Best fit</text></g>
+<text x="870" y="478" font-size="20" font-weight="800" fill="#BE185D" text-anchor="middle">Shortlist three, then compare</text>
+</svg>

@@ -72,6 +72,7 @@ import WhichDigitalMarketingServiceDoesYourBusinessNeedFirst from "./pages/Blogs
 import NashikSimhasthaKumbh2027DigitalMarketingForLocalBusinesses from "./pages/Blogs/nashik-simhastha-kumbh-2027-digital-marketing-for-local-businesses";
 import DigitalMarketingPlan2027ChecklistForNashikBusinesses from "./pages/Blogs/digital-marketing-plan-2027-checklist-for-nashik-businesses";
 import WhyIsMyWebsiteSlowCausesAndFixes from "./pages/Blogs/why-is-my-website-slow-causes-and-fixes";
+import HowToChooseADigitalMarketingAgencyInNashikQuestionsToAsk from "./pages/Blogs/how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -182,6 +183,7 @@ const App = () => {
               <Route path="/nashik-simhastha-kumbh-2027-digital-marketing-for-local-businesses" element={<NashikSimhasthaKumbh2027DigitalMarketingForLocalBusinesses />} />
               <Route path="/digital-marketing-plan-2027-checklist-for-nashik-businesses" element={<DigitalMarketingPlan2027ChecklistForNashikBusinesses />} />
               <Route path="/why-is-my-website-slow-causes-and-fixes" element={<WhyIsMyWebsiteSlowCausesAndFixes />} />
+              <Route path="/how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask" element={<HowToChooseADigitalMarketingAgencyInNashikQuestionsToAsk />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />
