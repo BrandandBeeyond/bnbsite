@@ -73,6 +73,8 @@ import NashikSimhasthaKumbh2027DigitalMarketingForLocalBusinesses from "./pages/
 import DigitalMarketingPlan2027ChecklistForNashikBusinesses from "./pages/Blogs/digital-marketing-plan-2027-checklist-for-nashik-businesses";
 import WhyIsMyWebsiteSlowCausesAndFixes from "./pages/Blogs/why-is-my-website-slow-causes-and-fixes";
 import HowToChooseADigitalMarketingAgencyInNashikQuestionsToAsk from "./pages/Blogs/how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask";
+import HowMuchDoesSocialMediaMarketingCostInNashik from "./pages/Blogs/how-much-does-social-media-marketing-cost-in-nashik";
+import HowMuchDoesLogoDesignCostInNashik from "./pages/Blogs/how-much-does-logo-design-cost-in-nashik";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -184,6 +186,8 @@ const App = () => {
               <Route path="/digital-marketing-plan-2027-checklist-for-nashik-businesses" element={<DigitalMarketingPlan2027ChecklistForNashikBusinesses />} />
               <Route path="/why-is-my-website-slow-causes-and-fixes" element={<WhyIsMyWebsiteSlowCausesAndFixes />} />
               <Route path="/how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask" element={<HowToChooseADigitalMarketingAgencyInNashikQuestionsToAsk />} />
+              <Route path="/how-much-does-social-media-marketing-cost-in-nashik" element={<HowMuchDoesSocialMediaMarketingCostInNashik />} />
+              <Route path="/how-much-does-logo-design-cost-in-nashik" element={<HowMuchDoesLogoDesignCostInNashik />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />

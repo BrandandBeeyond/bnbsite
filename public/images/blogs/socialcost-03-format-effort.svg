@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0FDFF"/><stop offset="1" stop-color="#C9F0F7"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#FACC15"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#083344" flood-opacity=".16"/></filter></defs>
+<style></style>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<text x="40" y="470" font-size="330" font-weight="900" fill="none" stroke="#06B6D4" stroke-width="3" opacity=".10">3</text>
+<circle cx="1130" cy="60" r="170" fill="#8B5CF6" opacity=".12"/><circle cx="90" cy="610" r="150" fill="#FB7185" opacity=".12"/>
+<rect x="70" y="92" width="62" height="62" rx="18" fill="url(#gr)"/><text x="101" y="135" font-size="32" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="70" y="236" font-size="44" font-weight="800" fill="#083344">Posts, carousels</text>
+<text x="70" y="292" font-size="44" font-weight="800" fill="#06B6D4">and reels differ</text>
+<path d="M72 322 q16 -14 32 0 t32 0 t32 0 t32 0 t32 0" stroke="#FB7185" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="70" y="372" font-size="24" fill="#3F6C7A">Video takes more time.</text>
+<rect x="70" y="534" width="326" height="42" rx="21" fill="#083344"/><circle cx="96" cy="555" r="9" fill="#FACC15"/><text x="116" y="562" font-size="19" font-weight="700" fill="#fff">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="600" y="90" width="540" height="430" rx="26" fill="#fff"/></g>
+<text x="630" y="140" font-size="24" font-weight="800" fill="#083344">Effort behind each format</text>
+<text x="630" y="210" font-size="21" font-weight="800" fill="#083344">Single post</text><rect x="630" y="224" width="150" height="26" rx="13" fill="#06B6D4"><animate attributeName="width" values="0;150;150;0" keyTimes="0;0.20;.9;1" dur="10s" repeatCount="indefinite"/></rect>
+<text x="630" y="310" font-size="21" font-weight="800" fill="#083344">Carousel</text><rect x="630" y="324" width="270" height="26" rx="13" fill="#8B5CF6"><animate attributeName="width" values="0;270;270;0" keyTimes="0;0.34;.9;1" dur="10s" repeatCount="indefinite"/></rect>
+<text x="630" y="410" font-size="21" font-weight="800" fill="#083344">Reel or video</text><rect x="630" y="424" width="420" height="26" rx="13" fill="#FB7185"><animate attributeName="width" values="0;420;420;0" keyTimes="0;0.48;.9;1" dur="10s" repeatCount="indefinite"/></rect>
+<text x="870" y="496" font-size="19" font-weight="700" fill="#3F6C7A" text-anchor="middle">More effort usually means a higher price</text>
+</svg>

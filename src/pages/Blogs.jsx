@@ -6,6 +6,22 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "How Much Does Logo Design Cost in Nashik? What You Pay For and What You Should Get",
+    thumbnail: "/images/blogs/logocost-01-shapes-to-logo.svg",
+    slug: "how-much-does-logo-design-cost-in-nashik",
+    blogpara:
+      "Logo design cost in Nashik depends on research, concepts, revisions and files. Learn what a proper logo package includes, your options and how to avoid mistakes.",
+    altseo: "logo design cost in nashik",
+  },
+  {
+    name: "How Much Does Social Media Marketing Cost in Nashik? What Decides the Price and What You Should Get",
+    thumbnail: "/images/blogs/socialcost-01-what-decides-price.svg",
+    slug: "how-much-does-social-media-marketing-cost-in-nashik",
+    blogpara:
+      "What decides social media marketing cost in Nashik? Learn what a package includes, management fee vs ad budget, and how to compare quotes fairly.",
+    altseo: "social media marketing cost in nashik",
+  },
+  {
     name: "How to Choose a Digital Marketing Agency in Nashik: 10 Questions to Ask Before You Hire",
     thumbnail: "/images/blogs/agency-01-compare.svg",
     slug: "how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask",
