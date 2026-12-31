@@ -6,6 +6,14 @@ import { brandSeriesPosts } from "./Blogs/brandSeriesPosts";
 const Blogs = () => {
   const blogs = [
   {
+    name: "7 Signs Your Website Needs a Redesign in 2027 (and What to Do Next)",
+    thumbnail: "/images/blogs/redesign-01-outdated-design.svg",
+    slug: "signs-your-website-needs-a-redesign",
+    blogpara:
+      "Outdated design, slow loading, poor mobile experience or few enquiries? Learn the 7 signs your website needs a redesign and how to plan the next step.",
+    altseo: "website redesign nashik",
+  },
+  {
     name: "How Much Does Logo Design Cost in Nashik? What You Pay For and What You Should Get",
     thumbnail: "/images/blogs/logocost-01-shapes-to-logo.svg",
     slug: "how-much-does-logo-design-cost-in-nashik",

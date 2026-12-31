@@ -75,6 +75,7 @@ import WhyIsMyWebsiteSlowCausesAndFixes from "./pages/Blogs/why-is-my-website-sl
 import HowToChooseADigitalMarketingAgencyInNashikQuestionsToAsk from "./pages/Blogs/how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask";
 import HowMuchDoesSocialMediaMarketingCostInNashik from "./pages/Blogs/how-much-does-social-media-marketing-cost-in-nashik";
 import HowMuchDoesLogoDesignCostInNashik from "./pages/Blogs/how-much-does-logo-design-cost-in-nashik";
+import SignsYourWebsiteNeedsARedesign from "./pages/Blogs/signs-your-website-needs-a-redesign";
 import WhyChooseBrandAndBeeyondDigitalMarketingPartner from "./pages/Blogs/why-choose-brand-and-beeyond-digital-marketing-partner";
 import BrandAndBeeyondGenerateMoreOnlineLeads from "./pages/Blogs/brand-and-beeyond-generate-more-online-leads";
 import BrandAndBeeyondGuideToGoogleFirstPageRanking from "./pages/Blogs/brand-and-beeyond-guide-to-google-first-page-ranking";
@@ -188,6 +189,7 @@ const App = () => {
               <Route path="/how-to-choose-a-digital-marketing-agency-in-nashik-questions-to-ask" element={<HowToChooseADigitalMarketingAgencyInNashikQuestionsToAsk />} />
               <Route path="/how-much-does-social-media-marketing-cost-in-nashik" element={<HowMuchDoesSocialMediaMarketingCostInNashik />} />
               <Route path="/how-much-does-logo-design-cost-in-nashik" element={<HowMuchDoesLogoDesignCostInNashik />} />
+              <Route path="/signs-your-website-needs-a-redesign" element={<SignsYourWebsiteNeedsARedesign />} />
               <Route path="/why-choose-brand-and-beeyond-digital-marketing-partner" element={<WhyChooseBrandAndBeeyondDigitalMarketingPartner />} />
               <Route path="/brand-and-beeyond-generate-more-online-leads" element={<BrandAndBeeyondGenerateMoreOnlineLeads />} />
               <Route path="/brand-and-beeyond-guide-to-google-first-page-ranking" element={<BrandAndBeeyondGuideToGoogleFirstPageRanking />} />

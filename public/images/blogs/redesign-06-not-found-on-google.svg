@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1EA"/><stop offset=".5" stop-color="#F2EEFF"/><stop offset="1" stop-color="#DFF7F0"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6B6B"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#25224D" flood-opacity=".15"/></filter></defs>
+<style></style>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1110" cy="60" r="170" fill="#8B7CF6" opacity=".16"/><circle cx="40" cy="610" r="150" fill="#2DD4A7" opacity=".18"/><circle cx="560" cy="40" r="70" fill="#FF6B6B" opacity=".12"/>
+<circle cx="130" cy="140" r="62" fill="none" stroke="url(#gr)" stroke-width="7"/><text x="130" y="116" font-size="17" font-weight="800" fill="#625E8A" text-anchor="middle" letter-spacing="2">SIGN</text><text x="130" y="168" font-size="48" font-weight="800" fill="#25224D" text-anchor="middle">6</text>
+<text x="70" y="280" font-size="44" font-weight="800" fill="#25224D">Google can not</text>
+<text x="70" y="336" font-size="44" font-weight="800" fill="#FF6B6B">find you</text>
+<path d="M72 364 q18 -12 36 0 t36 0 t36 0 t36 0" stroke="#8B7CF6" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="70" y="412" font-size="24" fill="#625E8A">Structure and SEO matter.</text>
+<rect x="70" y="540" width="326" height="42" rx="21" fill="#25224D"/><circle cx="96" cy="561" r="9" fill="#FBBF24"/><text x="116" y="568" font-size="19" font-weight="700" fill="#fff">Brand and Beeyond | Nashik</text>
+<g filter="url(#sh)"><rect x="630" y="90" width="490" height="430" rx="26" fill="#fff"/></g>
+<rect x="656" y="116" width="438" height="48" rx="24" fill="#ECE9FF"/><circle cx="684" cy="140" r="9" fill="none" stroke="#25224D" stroke-width="4"/><line x1="691" y1="147" x2="699" y2="155" stroke="#25224D" stroke-width="4" stroke-linecap="round"/><text x="712" y="147" font-size="19" fill="#625E8A">your service in Nashik</text>
+<rect x="656" y="186" width="438" height="60" rx="14" fill="#F6F3FF"/><rect x="676" y="204" width="200" height="11" rx="5.5" fill="#CFC9EE"/><rect x="676" y="224" width="300" height="8" rx="4.0" fill="#DDD8F5"/>
+<rect x="656" y="260" width="438" height="60" rx="14" fill="#F6F3FF"/><rect x="676" y="278" width="200" height="11" rx="5.5" fill="#CFC9EE"/><rect x="676" y="298" width="300" height="8" rx="4.0" fill="#DDD8F5"/>
+<rect x="656" y="334" width="438" height="60" rx="14" fill="#F6F3FF"/><rect x="676" y="352" width="200" height="11" rx="5.5" fill="#CFC9EE"/><rect x="676" y="372" width="300" height="8" rx="4.0" fill="#DDD8F5"/>
+<g><rect x="656" y="420" width="438" height="60" rx="14" fill="#FFF1EE" stroke="#FF6B6B" stroke-width="3"/><rect x="676" y="438" width="160" height="11" rx="5.5" fill="#FF6B6B"/><rect x="676" y="458" width="240" height="8" rx="4.0" fill="#F9C6C0"/><text x="1070" y="458" font-size="15" font-weight="800" fill="#FF6B6B" text-anchor="end">Page 5</text></g>
+<path d="M1040 400 v-110" stroke="#2DD4A7" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 12"><animate attributeName="stroke-dashoffset" from="0" to="-52" dur="1.6s" repeatCount="indefinite"/></path><path d="M1024 304 l16 -20 l16 20" fill="none" stroke="#2DD4A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
